@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "website",
+        "License": "CC-BY-2.5",
+        "License File": "site/chromium-os/servo/LICENSE",
+        "Version Number": "d9a0c174b535ee5165fb8ef278324be9efa49352",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/website.git@d9a0c174b535ee5165fb8ef278324be9efa49352",
+        "Description": "Chromium 官方网站源代码"
+    }
+]
